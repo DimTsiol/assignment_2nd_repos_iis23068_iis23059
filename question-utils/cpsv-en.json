@@ -1,0 +1,78 @@
+{
+    "PublicService": {
+        "evidence": [
+            {
+                "id": "E1",
+                "evs": [
+                    {
+                        "title": "Certificate of Studies",
+                        "description": "A recent certificate from your department's registry."
+                    }
+                ]
+            },
+            {
+                "id": "E2",
+                "evs": [
+                    {
+                        "title": "Copy of Tax Clearance Note",
+                        "description": "The latest tax clearance note (family or individual)."
+                    }
+                ]
+            },
+            {
+                "id": "E3",
+                "evs": [
+                    {
+                        "title": "Transcript of Grades",
+                        "description": "Official transcript with your current Grade Point Average (GPA)."
+                    }
+                ]
+            },
+            {
+                "id": "E4",
+                "evs": [
+                    {
+                        "title": "Copy of Bachelor's Degree",
+                        "description": "Official copy of your first degree."
+                    }
+                ]
+            },
+            {
+                "id": "E5",
+                "evs": [
+                    {
+                        "title": "Acceptance Letter",
+                        "description": "Official acceptance letter from the Master's or Doctoral program."
+                    }
+                ]
+            },
+            {
+                "id": "E6",
+                "evs": [
+                    {
+                        "title": "Curriculum Vitae (CV)",
+                        "description": "Your Curriculum Vitae (CV)."
+                    }
+                ]
+            },
+            {
+                "id": "E7",
+                "evs": [
+                    {
+                        "title": "Research Proposal",
+                        "description": "A brief description of your research proposal for your PhD."
+                    }
+                ]
+            },
+            {
+                "id": "E8",
+                "evs": [
+                    {
+                        "title": "Solemn Declaration",
+                        "description": "A solemn declaration stating you are not receiving another scholarship for the same studies."
+                    }
+                ]
+            }
+        ]
+    }
+}

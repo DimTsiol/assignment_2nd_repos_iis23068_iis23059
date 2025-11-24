@@ -1,0 +1,27 @@
+[
+    {
+        "id": 0,
+        "question": "Where can I find the official IKY calls for scholarships?",
+        "answer": "All active calls are posted on the official IKY website, in the 'Scholarships' section."
+    },
+    {
+        "id": 1,
+        "question": "Is the income I declare my individual or family income?",
+        "answer": "For undergraduate financial aid scholarships, the 'family' income is usually assessed, as defined by the tax clearance note."
+    },
+    {
+        "id": 2,
+        "question": "Can I get an IKY scholarship if I am already receiving another one?",
+        "answer": "Most calls explicitly state that receiving two scholarships simultaneously for the same studies is not permitted. You must check the terms of the specific call."
+    },
+    {
+        "id": 3,
+        "question": "Can I apply if I am in my 1st year of studies?",
+        "answer": "Most scholarships (e.g., financial aid) are for students from the 2nd year onwards, as they require grades from the previous year. However, special programs (e.g., for excellence upon admission) are announced separately."
+    },
+    {
+        "id": 4,
+        "question": "When do I submit the required documents?",
+        "answer": "Documents are usually submitted after the initial application and only if the candidate is deemed eligible. The exact procedure is always defined in the respective call for applications."
+    }
+]

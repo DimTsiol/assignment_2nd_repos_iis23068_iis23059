@@ -1,0 +1,59 @@
+[
+    {
+        "id": 0,
+        "question": "For which level of study are you interested in an IKY scholarship?",
+        "options": [
+            "Undergraduate Studies (University Student)",
+            "Postgraduate Studies (Master)",
+            "Doctoral Studies (PhD)"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Are you already a student at a Greek University and have completed at least one semester?",
+        "options": [
+            "Yes",
+            "No (e.g., I just passed the national exams)"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Is your annual family income (tax year 2024) below €30,000?",
+        "options": [
+            "Yes (it is below €30,000)",
+            "No (it is above €30,000)"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Have you successfully passed at least 50% of the courses from your previous academic year?",
+        "options": [
+            "Yes (I passed 50% or more)",
+            "No (I passed less than half)"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Have you already been accepted or are you already enrolled in a Master's or PhD program?",
+        "options": [
+            "Yes",
+            "No, I am still in the application process"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "Is your Bachelor's degree grade 'Very Good' (6.5) or higher?",
+        "options": [
+            "Yes",
+            "No (it is below 6.5)"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Are you already receiving another scholarship from any other institution for your current studies?",
+        "options": [
+            "No",
+            "Yes"
+        ]
+    }
+]
